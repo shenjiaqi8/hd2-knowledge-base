@@ -1,14 +1,14 @@
 # 绝地潜兵2知识库目录
 
 > 每个游戏数据大类对应一份 Markdown 文件，详见分类文档中的名称及别名索引。
-> 数据版本：`2026-11-29.10d0ce6a`
+> 数据版本：`2026-12-04.c25801a4`
 
-- [护甲套装（113 条）](generated/armor-sets.md)
-- [护甲（113 条）](generated/armors.md)
+- [护甲套装（115 条）](generated/armor-sets.md)
+- [护甲（115 条）](generated/armors.md)
 - [强化剂（20 条）](generated/boosters.md)
 - [护甲被动（32 条）](generated/passives.md)
 - [战略配备（119 条）](generated/stratagems.md)
-- [战争债券（26 条）](generated/warbonds.md)
+- [战争债券（27 条）](generated/warbonds.md)
 - [武器特性（28 条）](generated/weapon-traits.md)
 - [武器（109 条）](generated/weapons.md)
 
