@@ -2,15 +2,15 @@
   "inputMode": "sync",
   "sourceName": "api",
   "sourceBase": "https://helldivers-api.dionatha.com.br/v1",
-  "generatedAt": "2026-12-04T11:52:06Z",
-  "dataVersion": "2026-12-04.c25801a4",
+  "generatedAt": "2026-12-07T11:37:51Z",
+  "dataVersion": "2026-12-07.33811546",
   "completeForScope": true,
   "scope": "gameplay",
   "fileCount": 8,
   "collections": {
     "armor-sets": 115,
     "armors": 115,
-    "boosters": 20,
+    "boosters": 23,
     "passives": 32,
     "stratagems": 119,
     "warbonds": 27,
@@ -20,6 +20,6 @@
   "license": "CC BY-NC-SA 4.0; verify source page where applicable",
   "sourceRepository": "https://github.com/DionathaGoulart/Helldivers-api",
   "wiki": "https://helldivers.wiki.gg/",
-  "entityCount": 565,
+  "entityCount": 568,
   "layout": "one-file-per-category"
 }
