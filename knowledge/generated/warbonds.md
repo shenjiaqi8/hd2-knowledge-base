@@ -189,7 +189,7 @@ Borderline Justice is a Premium Warbond available for 1,000 Super Credits in the
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/borderline-justice.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Borderline_Justice_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -346,7 +346,7 @@ Castellan's Creed is a Legendary Warbond available for 1,500 Super Credits in th
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/castellans-creed.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Castellan's_Creed_Legendary_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -530,7 +530,7 @@ Chemical Agents is a Premium Warbond available for 1,000 Super Credits in the Wa
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/chemical-agents.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Chemical_Agents_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -686,7 +686,7 @@ Control Group is a Premium Warbond available for 1,000 Super Credits in the Warb
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/control-group.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Control_Group_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -884,7 +884,7 @@ Cutting Edge is a Premium Warbond available for 1,000 Super Credits in the Warbo
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/cutting-edge.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Cutting_Edge_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1082,7 +1082,7 @@ Democratic Detonation is a Premium Warbond available for 1,000 Super Credits in 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/democratic-detonation.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Democratic_Detonation_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1091,13 +1091,11 @@ Democratic Detonation is a Premium Warbond available for 1,000 Super Credits in 
 
 **分类：** 战争债券 (`warbonds`) · **ID：** `desert-legionnaires`
 
-> ⚠️ 数据标记为尚未正式上线（upcoming）；具体参数可能变化。
-
 **Wiki 原始词条：** https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond
 
 ### 简介
 
-Desert Legionnaires is a Legendary Warbond that will be available on December 15th, 2026 for 1500 of Super Credits in the Warbonds tab of the Acquisition Center.
+Desert Legionnaires is a Legendary Warbond available for 1500 Super Credits in the Warbonds tab of the Acquisition Center.
 
 ### 主要属性
 
@@ -1108,105 +1106,128 @@ Desert Legionnaires is a Legendary Warbond that will be available on December 15
 | `cost.currency` | super_credits |
 | `cost.amount` | 1500 |
 | `superCreditsClaimable` | 0 |
+| `medalsAllPages` | 582 |
+| `medalsAllItems` | 742 |
 | `pages\[1\].number` | 1 |
-| `pages\[1\].items\[1\].name` | CE-96 Lasgun |
-| `pages\[1\].items\[1\].wikiType` | Energy-Based Primary |
-| `pages\[1\].items\[1\].ref` | — |
-| `pages\[1\].items\[1\].cost` | — |
+| `pages\[1\].items\[1\].name` | PS-26 Death Commando |
+| `pages\[1\].items\[1\].wikiType` | Helmet |
+| `pages\[1\].items\[1\].ref.collection` | helmets |
+| `pages\[1\].items\[1\].ref.id` | ps-26-death-commando |
+| `pages\[1\].items\[1\].ref.variant` | — |
+| `pages\[1\].items\[1\].cost.currency` | medals |
+| `pages\[1\].items\[1\].cost.amount` | 15 |
 | `pages\[1\].items\[2\].name` | PS-26 Death Commando |
 | `pages\[1\].items\[2\].wikiType` | Helmet |
 | `pages\[1\].items\[2\].ref.collection` | helmets |
 | `pages\[1\].items\[2\].ref.id` | ps-26-death-commando |
 | `pages\[1\].items\[2\].ref.variant` | — |
-| `pages\[1\].items\[2\].cost` | — |
+| `pages\[1\].items\[2\].cost.currency` | medals |
+| `pages\[1\].items\[2\].cost.amount` | 15 |
 | `pages\[1\].items\[3\].name` | PS-26 Death Commando |
 | `pages\[1\].items\[3\].wikiType` | Light Armor |
 | `pages\[1\].items\[3\].ref.collection` | armors |
 | `pages\[1\].items\[3\].ref.id` | ps-26-death-commando |
 | `pages\[1\].items\[3\].ref.variant` | — |
-| `pages\[1\].items\[3\].cost` | — |
+| `pages\[1\].items\[3\].cost.currency` | medals |
+| `pages\[1\].items\[3\].cost.amount` | 45 |
 | `pages\[1\].items\[4\].name` | Herald of Death |
 | `pages\[1\].items\[4\].wikiType` | Cape |
 | `pages\[1\].items\[4\].ref.collection` | capes |
 | `pages\[1\].items\[4\].ref.id` | herald-of-death |
 | `pages\[1\].items\[4\].ref.variant` | — |
-| `pages\[1\].items\[4\].cost` | — |
+| `pages\[1\].items\[4\].cost.currency` | medals |
+| `pages\[1\].items\[4\].cost.amount` | 8 |
 | `pages\[1\].items\[5\].name` | Herald of Death |
 | `pages\[1\].items\[5\].wikiType` | Player Card |
 | `pages\[1\].items\[5\].ref.collection` | player-cards |
 | `pages\[1\].items\[5\].ref.id` | herald-of-death |
 | `pages\[1\].items\[5\].ref.variant` | — |
-| `pages\[1\].items\[5\].cost` | — |
+| `pages\[1\].items\[5\].cost.currency` | medals |
+| `pages\[1\].items\[5\].cost.amount` | 2 |
 | `pages\[1\].items\[6\].name` | Spice Gray Hellpod |
 | `pages\[1\].items\[6\].wikiType` | Pattern |
 | `pages\[1\].items\[6\].ref` | — |
-| `pages\[1\].items\[6\].cost` | — |
+| `pages\[1\].items\[6\].cost.currency` | medals |
+| `pages\[1\].items\[6\].cost.amount` | 20 |
+| `pages\[1\].items\[7\].name` | CQC-63 Crysknife |
+| `pages\[1\].items\[7\].wikiType` | Melee |
+| `pages\[1\].items\[7\].ref` | — |
+| `pages\[1\].items\[7\].cost.currency` | medals |
+| `pages\[1\].items\[7\].cost.amount` | 35 |
+| `pages\[1\].items\[8\].name` | Long Live the Fighters |
+| `pages\[1\].items\[8\].wikiType` | Emote |
+| `pages\[1\].items\[8\].ref` | — |
+| `pages\[1\].items\[8\].cost.currency` | medals |
+| `pages\[1\].items\[8\].cost.amount` | 20 |
 | `pages\[2\].number` | 2 |
-| `pages\[2\].items\[1\].name` | DI-2 Shield Piercer |
-| `pages\[2\].items\[1\].wikiType` | Support Weapon |
-| `pages\[2\].items\[1\].ref.collection` | stratagems |
-| `pages\[2\].items\[1\].ref.id` | di-2-shield-piercer |
-| `pages\[2\].items\[1\].ref.variant` | — |
-| `pages\[2\].items\[1\].cost` | — |
+| `pages\[2\].items\[1\].name` | CE-96 Lasgun |
+| `pages\[2\].items\[1\].wikiType` | Energy-Based Primary |
+| `pages\[2\].items\[1\].ref` | — |
+| `pages\[2\].items\[1\].cost.currency` | medals |
+| `pages\[2\].items\[1\].cost.amount` | 50 |
 | `pages\[2\].items\[2\].name` | PS-01 Interplanetary Soldier |
 | `pages\[2\].items\[2\].wikiType` | Helmet |
 | `pages\[2\].items\[2\].ref.collection` | helmets |
 | `pages\[2\].items\[2\].ref.id` | ps-01-interplanetary-soldier |
 | `pages\[2\].items\[2\].ref.variant` | — |
-| `pages\[2\].items\[2\].cost` | — |
+| `pages\[2\].items\[2\].cost.currency` | medals |
+| `pages\[2\].items\[2\].cost.amount` | 45 |
 | `pages\[2\].items\[3\].name` | PS-01 Interplanetary Soldier |
 | `pages\[2\].items\[3\].wikiType` | Medium Armor |
 | `pages\[2\].items\[3\].ref.collection` | armors |
 | `pages\[2\].items\[3\].ref.id` | ps-01-interplanetary-soldier |
 | `pages\[2\].items\[3\].ref.variant` | — |
-| `pages\[2\].items\[3\].cost` | — |
-| `pages\[2\].items\[4\].name` | Spice Gray FRV |
+| `pages\[2\].items\[3\].cost.currency` | medals |
+| `pages\[2\].items\[3\].cost.amount` | 55 |
+| `pages\[2\].items\[4\].name` | Spice Gray Shuttle |
 | `pages\[2\].items\[4\].wikiType` | Pattern |
 | `pages\[2\].items\[4\].ref` | — |
-| `pages\[2\].items\[4\].cost` | — |
-| `pages\[2\].items\[5\].name` | Spice Gray Shuttle |
-| `pages\[2\].items\[5\].wikiType` | Pattern |
-| `pages\[2\].items\[5\].ref` | — |
-| `pages\[2\].items\[5\].cost` | — |
+| `pages\[2\].items\[4\].cost.currency` | medals |
+| `pages\[2\].items\[4\].cost.amount` | 50 |
+| `pages\[2\].items\[5\].name` | Conqueror's Mantle |
+| `pages\[2\].items\[5\].wikiType` | Cape |
+| `pages\[2\].items\[5\].ref.collection` | capes |
+| `pages\[2\].items\[5\].ref.id` | conquerors-mantle |
+| `pages\[2\].items\[5\].ref.variant` | — |
+| `pages\[2\].items\[5\].cost.currency` | medals |
+| `pages\[2\].items\[5\].cost.amount` | 25 |
 | `pages\[2\].items\[6\].name` | Conqueror's Mantle |
-| `pages\[2\].items\[6\].wikiType` | Cape |
-| `pages\[2\].items\[6\].ref.collection` | capes |
+| `pages\[2\].items\[6\].wikiType` | Player Card |
+| `pages\[2\].items\[6\].ref.collection` | player-cards |
 | `pages\[2\].items\[6\].ref.id` | conquerors-mantle |
 | `pages\[2\].items\[6\].ref.variant` | — |
-| `pages\[2\].items\[6\].cost` | — |
-| `pages\[2\].items\[7\].name` | Conqueror's Mantle |
-| `pages\[2\].items\[7\].wikiType` | Player Card |
-| `pages\[2\].items\[7\].ref.collection` | player-cards |
-| `pages\[2\].items\[7\].ref.id` | conquerors-mantle |
-| `pages\[2\].items\[7\].ref.variant` | — |
-| `pages\[2\].items\[7\].cost` | — |
+| `pages\[2\].items\[6\].cost.currency` | medals |
+| `pages\[2\].items\[6\].cost.amount` | 7 |
 | `pages\[3\].number` | 3 |
 | `pages\[3\].items\[1\].name` | BOM-30 Stone Burner |
 | `pages\[3\].items\[1\].wikiType` | Stratagems |
 | `pages\[3\].items\[1\].ref.collection` | stratagems |
 | `pages\[3\].items\[1\].ref.id` | bom-30-stone-burner |
 | `pages\[3\].items\[1\].ref.variant` | — |
-| `pages\[3\].items\[1\].cost` | — |
-| `pages\[3\].items\[2\].name` | Spice Gray Tank |
-| `pages\[3\].items\[2\].wikiType` | Pattern |
-| `pages\[3\].items\[2\].ref` | — |
-| `pages\[3\].items\[2\].cost` | — |
+| `pages\[3\].items\[1\].cost.currency` | medals |
+| `pages\[3\].items\[1\].cost.amount` | 110 |
+| `pages\[3\].items\[2\].name` | DI-2 Shield Piercer |
+| `pages\[3\].items\[2\].wikiType` | Support Weapon |
+| `pages\[3\].items\[2\].ref.collection` | stratagems |
+| `pages\[3\].items\[2\].ref.id` | di-2-shield-piercer |
+| `pages\[3\].items\[2\].ref.variant` | — |
+| `pages\[3\].items\[2\].cost.currency` | medals |
+| `pages\[3\].items\[2\].cost.amount` | 110 |
 | `pages\[3\].items\[3\].name` | Spice Gray Exosuit |
 | `pages\[3\].items\[3\].wikiType` | Pattern |
 | `pages\[3\].items\[3\].ref` | — |
-| `pages\[3\].items\[3\].cost` | — |
-| `pages\[3\].items\[4\].name` | CQC-63 Crysknife |
-| `pages\[3\].items\[4\].wikiType` | Melee |
+| `pages\[3\].items\[3\].cost.currency` | medals |
+| `pages\[3\].items\[3\].cost.amount` | 55 |
+| `pages\[3\].items\[4\].name` | Spice Gray FRV |
+| `pages\[3\].items\[4\].wikiType` | Pattern |
 | `pages\[3\].items\[4\].ref` | — |
-| `pages\[3\].items\[4\].cost` | — |
-| `pages\[3\].items\[5\].name` | Long Live the Fighters |
-| `pages\[3\].items\[5\].wikiType` | Emote |
+| `pages\[3\].items\[4\].cost.currency` | medals |
+| `pages\[3\].items\[4\].cost.amount` | 55 |
+| `pages\[3\].items\[5\].name` | Chosen One |
+| `pages\[3\].items\[5\].wikiType` | Title |
 | `pages\[3\].items\[5\].ref` | — |
-| `pages\[3\].items\[5\].cost` | — |
-| `pages\[3\].items\[6\].name` | Chosen One |
-| `pages\[3\].items\[6\].wikiType` | Title |
-| `pages\[3\].items\[6\].ref` | — |
-| `pages\[3\].items\[6\].cost` | — |
+| `pages\[3\].items\[5\].cost.currency` | medals |
+| `pages\[3\].items\[5\].cost.amount` | 20 |
 
 
 ### 数据来源与许可
@@ -1214,7 +1235,7 @@ Desert Legionnaires is a Legendary Warbond that will be available on December 15
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/desert-legionnaires.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1398,7 +1419,7 @@ Dust Devils is a Premium Warbond available for 1,000 Super Credits in the Warbon
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/dust-devils.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Dust_Devils_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1589,7 +1610,7 @@ Entrenched Division is a Premium Warbond available for 1,000 Super Credits in th
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/entrenched-division.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Entrenched_Division_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1773,7 +1794,7 @@ Exo Experts is a Premium Warbond available for 1,000 Super Credits in the Warbon
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/exo-experts.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Exo_Experts_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1971,7 +1992,7 @@ Force of Law is a Premium Warbond available for 1,000 Super Credits in the Warbo
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/force-of-law.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Force_of_Law_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2162,7 +2183,7 @@ Freedom's Flame is a Premium Warbond available for 1,000 Super Credits in the Wa
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/freedoms-flame.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Freedom's_Flame_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2747,7 +2768,7 @@ Helldivers Mobilize! is a Standard Warbond automatically available for free in t
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/helldivers-mobilize.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Helldivers_Mobilize_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2892,7 +2913,7 @@ Helldrivers is an Essential Warbond that is available for 700 Super Credits in t
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/helldrivers.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Helldrivers_Essential_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3085,7 +3106,7 @@ Ironclad Democracy is a Premium Warbond available for 1,000 Super Credits in the
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/ironclad-democracy.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Ironclad_Democracy_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3241,7 +3262,7 @@ Masters of Ceremony is a Premium Warbond available for 1,000 Super Credits in th
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/masters-of-ceremony.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Masters_of_Ceremony_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3398,7 +3419,7 @@ Obedient Democracy Support Troopers (ODST) is a Legendary Warbond featuring a cr
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/obedient-democracy-support-troopers.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Obedient_Democracy_Support_Troopers_Legendary_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3596,7 +3617,7 @@ Polar Patriots is a Premium Warbond available for 1,000 Super Credits in the War
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/polar-patriots.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Polar_Patriots_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3773,7 +3794,7 @@ Python Commandos is a Premium Warbond available for 1,000 Super Credits in the W
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/python-commandos.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Python_Commandos_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3936,7 +3957,7 @@ Redacted Regiment is a Premium Warbond available for 1,000 Super Credits in the 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/redacted-regiment.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Redacted_Regiment_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4084,7 +4105,7 @@ Righteous Revenants is a Legendary Warbond featuring the second version of the H
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/righteous-revenants.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Righteous_Revenants_Legendary_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4242,7 +4263,7 @@ Scope of Authority is a Premium Warbond that is available for 1,000 Super Credit
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/scope-of-authority.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Scope_of_Authority_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4391,7 +4412,7 @@ Servants of Freedom is a Premium Warbond available for 1,000 Super Credits in th
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/servants-of-freedom.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Servants_of_Freedom_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4575,7 +4596,7 @@ Siege Breakers is a Premium Warbond available for 1,000 Super Credits in the War
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/siege-breakers.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Siege_Breakers_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4780,7 +4801,7 @@ Steeled Veterans is a Premium Warbond available for 1,000 Super Credits in the W
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/steeled-veterans.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Steeled_Veterans_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4957,7 +4978,7 @@ Truth Enforcers is a Premium Warbond available for 1,000 Super Credits in the Wa
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/truth-enforcers.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Truth_Enforcers_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5141,7 +5162,7 @@ Urban Legends is a Premium Warbond available for 1,000 Super Credits in the Warb
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/urban-legends.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Urban_Legends_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5332,7 +5353,7 @@ Viper Commandos is a Premium Warbond available for 1,000 Super Credits in the Wa
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/warbonds/viper-commandos.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Viper_Commandos_Premium_Warbond
-- 数据版本：`2026-12-14.0c5647dd`
+- 数据版本：`2026-12-15.54686b9d`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
