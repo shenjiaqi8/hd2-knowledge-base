@@ -2,8 +2,8 @@
   "inputMode": "sync",
   "sourceName": "api",
   "sourceBase": "https://helldivers-api.dionatha.com.br/v1",
-  "generatedAt": "2026-12-15T15:23:44Z",
-  "dataVersion": "2026-12-15.54686b9d",
+  "generatedAt": "2026-12-18T13:28:00Z",
+  "dataVersion": "2026-12-18.3fa1fdf9",
   "completeForScope": true,
   "scope": "gameplay",
   "fileCount": 8,
@@ -14,12 +14,12 @@
     "passives": 33,
     "stratagems": 121,
     "warbonds": 28,
-    "weapon-traits": 30,
-    "weapons": 111
+    "weapon-traits": 34,
+    "weapons": 113
   },
   "license": "CC BY-NC-SA 4.0; verify source page where applicable",
   "sourceRepository": "https://github.com/DionathaGoulart/Helldivers-api",
   "wiki": "https://helldivers.wiki.gg/",
-  "entityCount": 580,
+  "entityCount": 586,
   "layout": "one-file-per-category"
 }
