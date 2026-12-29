@@ -1,6 +1,6 @@
 # 绝地潜兵2 — 战略配备
 
-> 本文件汇总 121 条战略配备资料；实体名称为二级标题，可直接按名称和别名检索。
+> 本文件汇总 124 条战略配备资料；实体名称为二级标题，可直接按名称和别名检索。
 > 数据源为社区整理，数值可能随游戏版本变化。
 
 ## 名称及别名索引
@@ -32,6 +32,9 @@
 - **B/FLAM-80 Cremator** · ID: `b-flam-80-cremator`
 - **B/MD C4 Pack** · ID: `b-md-c4-pack`
 - **BOM-30 Stone Burner** · ID: `bom-30-stone-burner`
+- **Buzzard Mini-Nuke Strike** · ID: `buzzard-mini-nuke-strike`
+- **Buzzard Napalm Barrage** · ID: `buzzard-napalm-barrage`
+- **Buzzard Rearm** · ID: `buzzard-rearm`
 - **Call In Super Destroyer** · ID: `call-in-super-destroyer`
 - **Cargo Container** · ID: `cargo-container`
 - **CQC-1 One True Flag** · ID: `cqc-1-one-true-flag`
@@ -256,7 +259,7 @@ The 40-K Meltagun is a Stratagem that calls down a Support Weapon that fires a s
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/40-k-meltagun.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/40-K_Meltagun
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -380,7 +383,7 @@ The A/AC-8 Autocannon Sentry is a powerful defensive stratagem firing armor-pier
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-ac-8-autocannon-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/AC-8_Autocannon_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -476,7 +479,7 @@ The A/ARC-3 Tesla Tower is a Sentry that sends electric arcs toward all entities
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-arc-3-tesla-tower.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/ARC-3_Tesla_Tower
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -648,7 +651,7 @@ The Flame Sentry is a close-range incendiary sentry stratagem.
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-flam-40-flame-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/FLAM-40_Flame_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -752,7 +755,7 @@ The A/G-16 Gatling Sentry is a defensive stratagem that fires at an extremely fa
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-g-16-gatling-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/G-16_Gatling_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -913,7 +916,7 @@ The A/GM-17 Gas Mortar Sentry is a powerful defensive stratagem able to deploy g
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-gm-17-gas-mortar-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/GM-17_Gas_Mortar_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -969,44 +972,6 @@ The Laser Sentry is a close-range incendiary sentry stratagem from the Control G
 | `shipModules\[6\].effect` | Sentries takes 50% less damage from explosions. |
 
 
-### 攻击模式、伤害与穿甲
-
-#### 1. LASER SENTRY B（beam）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 350 |
-| `damage.durable` | 200 |
-| `damage.type` | Laser |
-| `penetration.direct` | heavy |
-| `penetration.slightAngle` | heavy |
-| `penetration.largeAngle` | heavy |
-| `penetration.extremeAngle` | heavy |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | 20 |
-| `forces.stagger` | 0 |
-| `forces.push` | 0 |
-
-
-#### 2. Fire（status）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 100 |
-| `damage.durable` | 100 |
-| `damage.type` | Fire |
-| `penetration.direct` | heavy |
-| `penetration.slightAngle` | heavy |
-| `penetration.largeAngle` | heavy |
-| `penetration.extremeAngle` | unarmored |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | 0 |
-| `forces.stagger` | 0 |
-| `forces.push` | 0 |
-
-
 ### 获取方式
 
 | 字段 | 数值 |
@@ -1025,7 +990,7 @@ The Laser Sentry is a close-range incendiary sentry stratagem from the Control G
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-las-98-laser-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/LAS-98_Laser_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1152,7 +1117,7 @@ The A/M-12 Mortar Sentry is a very powerful defensive stratagem able to destroy 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-m-12-mortar-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/M-12_Mortar_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1317,7 +1282,7 @@ The A/M-23 EMS Mortar Sentry is a defensive stratagem. It is a mortar sentry rec
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-m-23-ems-mortar-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/M-23_EMS_Mortar_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1421,7 +1386,7 @@ The A/MG-43 Machine Gun Sentry is a defensive stratagem capable of laying down s
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-mg-43-machine-gun-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/MG-43_Machine_Gun_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1565,7 +1530,7 @@ The A/MLS-4X Rocket Sentry is a defensive stratagem that fires powerful rockets 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/a-mls-4x-rocket-sentry.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/A/MLS-4X_Rocket_Sentry
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1749,7 +1714,7 @@ The AC-8 Autocannon is a Support Weapon that fires explosive, armor-piercing APH
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/ac-8-autocannon.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/AC-8_Autocannon
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1798,7 +1763,7 @@ The Activate E-711 Extraction Drill Stratagem allows Helldivers to activate the 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/activate-e-711-extraction-drill.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Activate_E-711_Extraction_Drill
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1894,7 +1859,7 @@ The AMW-20 Apex is a Support Weapon that deploys a high-powered anti-materiel ri
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/amw-20-apex.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/AMW-20_Apex
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -1997,7 +1962,7 @@ The Anti-Materiel Rifle (abbreviated as AMR) is a precision Support Weapon able 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/apw-1-anti-materiel-rifle.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/APW-1_Anti-Materiel_Rifle
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2046,7 +2011,7 @@ The Aquifer Drill Stratagem is only available during the Infiltrate Illuminate L
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/aquifer-drill.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Aquifer_Drill
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2154,7 +2119,7 @@ The Arc Thrower is a support weapon that projects an arc of lightning that can c
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/arc-3-arc-thrower.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/ARC-3_Arc_Thrower
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2245,7 +2210,7 @@ The AX/AR-23 Guard Dog is a Stratagem that calls down a defensive drone that is 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/ax-ar-23-guard-dog.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/AX/AR-23_Guard_Dog
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2347,7 +2312,7 @@ The AX/ARC-3 K-9 is a backpack Stratagem that provides support to the player by 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/ax-arc-3-k-9.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/AX/ARC-3_K-9
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2488,7 +2453,7 @@ The AX/FLAM-75 Hot Dog is a backpack Stratagem that provides support to the play
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/ax-flam-75-hot-dog.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/AX/FLAM-75_Hot_Dog
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2592,7 +2557,7 @@ The AX/LAS-5 Rover is a backpack Stratagem that provides fire support fire to th
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/ax-las-5-rover.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/AX/LAS-5_Rover
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2712,7 +2677,7 @@ The AX/TX-13 Dog Breath is a backpack Stratagem that provides defensive support 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/ax-tx-13-dog-breath.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/AX/TX-13_Dog_Breath
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2778,7 +2743,7 @@ The Supply Pack is a backpack stratagem allows Helldivers to carry supplies to s
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/b-1-supply-pack.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/B-1_Supply_Pack
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -2864,7 +2829,7 @@ The Portable Hellbomb is a backpack Stratagem that grants the player the utility
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/b-100-portable-hellbomb.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/B-100_Portable_Hellbomb
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3009,7 +2974,7 @@ The B/FLAM-80 Cremator is a Stratagem that calls down a Support Weapon consistin
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/b-flam-80-cremator.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/B/FLAM-80_Cremator
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3024,7 +2989,7 @@ The B/FLAM-80 Cremator is a Stratagem that calls down a Support Weapon consistin
 
 ### 简介
 
-The B/MD C4 Pack is a Utility Item backpack filled with bricks of C4 that can be remotely detonated.
+The B/MD C4 Pack is a specialized Utility Stratagem, featuring a backpack filled with explosive C4 charges that can be remotely detonated.
 
 ### 主要属性
 
@@ -3095,7 +3060,7 @@ The B/MD C4 Pack is a Utility Item backpack filled with bricks of C4 that can be
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/b-md-c4-pack.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/B/MD_C4_Pack
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3187,7 +3152,300 @@ The Stone Burner is a Stratagem that deploys a massive explosive device that mus
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/bom-30-stone-burner.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/BOM-30_Stone_Burner
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
+- 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
+
+---
+
+## Buzzard Mini-Nuke Strike
+
+**分类：** 战略配备 (`stratagems`) · **ID：** `buzzard-mini-nuke-strike`
+
+**Wiki 原始词条：** https://helldivers.wiki.gg/wiki/Buzzard_Mini-Nuke_Strike
+
+### 简介
+
+The Buzzard Mini-Nuke Strike is an Offensive Stratagem that deploys a Buzzard to release a mini-nuke that embeds itself in the ground before exploding.
+
+### 主要属性
+
+| 字段 | 数值 |
+|---|---|
+| `permitType` | offensive |
+| `availability` | loadout |
+| 类型 (`kind`) | buzzard |
+| 特性 ID (`traitIds`) | explosive, buzzard, anti-tank |
+| 输入指令 (`code`) | up, left, down, down, up, up |
+| 冷却时间（秒） (`cooldownS`) | 45 |
+| `cooldownVariants\[1\].label` | With Morale Augmentation |
+| `cooldownVariants\[1\].seconds` | 42.75 |
+| 呼叫时间（秒） (`callInTimeS`) | 10 |
+| 使用次数 (`uses`) | 1 |
+| `shipModules` | — |
+
+
+### 攻击模式、伤害与穿甲
+
+#### 1. S P2（projectile）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 2000 |
+| `damage.durable` | 2000 |
+| `damage.type` | Ballistic |
+| `penetration.direct` | anti_tank_iii |
+| `penetration.slightAngle` | anti_tank_iii |
+| `penetration.largeAngle` | anti_tank_iii |
+| `penetration.extremeAngle` | anti_tank_iii |
+| `projectile.pellets` | — |
+| `projectile.massG` | 500 |
+| `projectile.initialVelocityMps` | 500 |
+| `projectile.dragFactorPct` | — |
+| `projectile.gravityFactorPct` | 500 |
+| `projectile.penetrationSlowdownPct` | 25 |
+| `area` | — |
+| `forces.demolition` | 50 |
+| `forces.stagger` | 20 |
+| `forces.push` | 15 |
+
+
+#### 2. S P2 E（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 10000 |
+| `damage.durable` | 10000 |
+| `damage.type` | Explosion |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 17 |
+| `area.outerRadiusM` | 25 |
+| `area.shockwaveRadiusM` | 45 |
+| `forces.demolition` | 60 |
+| `forces.stagger` | 50 |
+| `forces.push` | 100 |
+
+
+#### 3. S P2 IE（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 100 |
+| `damage.durable` | 100 |
+| `damage.type` | Explosion |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 1 |
+| `area.outerRadiusM` | 3 |
+| `area.shockwaveRadiusM` | 6 |
+| `forces.demolition` | 40 |
+| `forces.stagger` | 10 |
+| `forces.push` | 40 |
+
+
+### 获取方式
+
+| 字段 | 数值 |
+|---|---|
+| `type` | event |
+| `label` | Incandescent Wrath |
+| 战争债券 ID (`warbondId`) | — |
+| `page` | — |
+| 消耗 (`cost`) | — |
+| `rotating` | — |
+
+
+### 数据来源与许可
+
+- 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
+- API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/buzzard-mini-nuke-strike.json
+- Wiki 词条：https://helldivers.wiki.gg/wiki/Buzzard_Mini-Nuke_Strike
+- 数据版本：`2026-12-28.8680ee37`
+- 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
+
+---
+
+## Buzzard Napalm Barrage
+
+**分类：** 战略配备 (`stratagems`) · **ID：** `buzzard-napalm-barrage`
+
+**Wiki 原始词条：** https://helldivers.wiki.gg/wiki/Buzzard_Napalm_Barrage
+
+### 简介
+
+The Buzzard Napalm Barrage is an Offensive Stratagem that deploys a Buzzard to release a large incendiary payload that ignites the targeted area.
+
+### 主要属性
+
+| 字段 | 数值 |
+|---|---|
+| `permitType` | offensive |
+| `availability` | loadout |
+| 类型 (`kind`) | buzzard |
+| 特性 ID (`traitIds`) | explosive, buzzard, incendiary |
+| 输入指令 (`code`) | up, left, left, right, down, down |
+| 冷却时间（秒） (`cooldownS`) | 45 |
+| `cooldownVariants\[1\].label` | With Morale Augmentation |
+| `cooldownVariants\[1\].seconds` | 42.75 |
+| 呼叫时间（秒） (`callInTimeS`) | 11 |
+| 使用次数 (`uses`) | 2 |
+| `shipModules` | — |
+
+
+### 攻击模式、伤害与穿甲
+
+#### 1. S P（projectile）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 1500 |
+| `damage.durable` | 1500 |
+| `damage.type` | Ballistic |
+| `penetration.direct` | anti_tank_iii |
+| `penetration.slightAngle` | anti_tank_iii |
+| `penetration.largeAngle` | anti_tank_iii |
+| `penetration.extremeAngle` | anti_tank_iii |
+| `projectile.pellets` | — |
+| `projectile.massG` | 500 |
+| `projectile.initialVelocityMps` | 1000 |
+| `projectile.dragFactorPct` | — |
+| `projectile.gravityFactorPct` | 100 |
+| `projectile.penetrationSlowdownPct` | 25 |
+| `area` | — |
+| `forces.demolition` | 40 |
+| `forces.stagger` | 20 |
+| `forces.push` | 15 |
+
+
+#### 2. S P IE（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 250 |
+| `damage.durable` | 250 |
+| `damage.type` | Explosion |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 1.60000002 |
+| `area.outerRadiusM` | 8 |
+| `area.shockwaveRadiusM` | 10 |
+| `forces.demolition` | 30 |
+| `forces.stagger` | 50 |
+| `forces.push` | 40 |
+
+
+#### 3. BurningHeavy（status）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 200 |
+| `damage.durable` | 200 |
+| `damage.type` | Fire |
+| `penetration.direct` | heavy |
+| `penetration.slightAngle` | heavy |
+| `penetration.largeAngle` | heavy |
+| `penetration.extremeAngle` | unarmored |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | 0 |
+| `forces.stagger` | 0 |
+| `forces.push` | 0 |
+
+
+#### 4. Fire（status）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 100 |
+| `damage.durable` | 100 |
+| `damage.type` | Fire |
+| `penetration.direct` | heavy |
+| `penetration.slightAngle` | heavy |
+| `penetration.largeAngle` | heavy |
+| `penetration.extremeAngle` | unarmored |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | 0 |
+| `forces.stagger` | 0 |
+| `forces.push` | 0 |
+
+
+### 获取方式
+
+| 字段 | 数值 |
+|---|---|
+| `type` | event |
+| `label` | Incandescent Wrath |
+| 战争债券 ID (`warbondId`) | — |
+| `page` | — |
+| 消耗 (`cost`) | — |
+| `rotating` | — |
+
+
+### 数据来源与许可
+
+- 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
+- API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/buzzard-napalm-barrage.json
+- Wiki 词条：https://helldivers.wiki.gg/wiki/Buzzard_Napalm_Barrage
+- 数据版本：`2026-12-28.8680ee37`
+- 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
+
+---
+
+## Buzzard Rearm
+
+**分类：** 战略配备 (`stratagems`) · **ID：** `buzzard-rearm`
+
+**Wiki 原始词条：** https://helldivers.wiki.gg/wiki/Buzzard_Rearm
+
+### 简介
+
+The Buzzard Rearm Stratagem is used to send the Buzzard back to the Super Destroyer to replenish its munitions. It is only available when Helldivers do not have their maximum capacity of Buzzard stratagems loaded.
+
+### 主要属性
+
+| 字段 | 数值 |
+|---|---|
+| `permitType` | mission |
+| `availability` | mission |
+| 类型 (`kind`) | mission |
+| 特性 ID (`traitIds`) | — |
+| 输入指令 (`code`) | up, left, down, right, up, up |
+| 冷却时间（秒） (`cooldownS`) | 0 |
+| `cooldownVariants\[1\].label` | With Morale Augmentation |
+| `cooldownVariants\[1\].seconds` | 0 |
+| 呼叫时间（秒） (`callInTimeS`) | 0 |
+| 使用次数 (`uses`) | unlimited |
+| `shipModules` | — |
+
+
+### 获取方式
+
+| 字段 | 数值 |
+|---|---|
+| `type` | other |
+| `label` |  |
+| 战争债券 ID (`warbondId`) | — |
+| `page` | — |
+| 消耗 (`cost`) | — |
+| `rotating` | — |
+
+
+### 数据来源与许可
+
+- 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
+- API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/buzzard-rearm.json
+- Wiki 词条：https://helldivers.wiki.gg/wiki/Buzzard_Rearm
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3232,7 +3490,7 @@ The Call In Super Destroyer Stratagem is a used to call in a Helldiver's Super D
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/call-in-super-destroyer.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Call_In_Super_Destroyer
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3281,7 +3539,7 @@ The Cargo Container Stratagem allows Helldivers to call down a Pelican carrying 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/cargo-container.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Cargo_Container
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3366,7 +3624,7 @@ The One True Flag is a Melee Support Weapon. Attacking will thrust the One True 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/cqc-1-one-true-flag.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/CQC-1_One_True_Flag
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3477,7 +3735,7 @@ The CQC-20 Breaching Hammer is a Melee Support Weapon, which is capable of deali
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/cqc-20-breaching-hammer.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/CQC-20_Breaching_Hammer
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3562,7 +3820,7 @@ The CQC-9 Defoliation Tool is a Melee Support Weapon chainsaw, which is capable 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/cqc-9-defoliation-tool.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/CQC-9_Defoliation_Tool
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3611,7 +3869,7 @@ The Dark Fluid Vessel Stratagem allows Helldivers to call down a Hellpod contain
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/dark-fluid-vessel.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Dark_Fluid_Vessel
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3719,7 +3977,7 @@ The Shield Piercer is handheld missile launcher that can fire guided/unguided mi
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/di-2-shield-piercer.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/DI-2_Shield_Piercer
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3829,7 +4087,7 @@ The Anti-Tank Emplacement, shortened to AT Emplacement or ATE, is a Stratagem th
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/e-at-12-anti-tank-emplacement.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/E/AT-12_Anti-Tank_Emplacement
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -3941,7 +4199,7 @@ The Grenadier Battlement is an Stratagem that deploys ballistic cover with a mou
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/e-gl-21-grenadier-battlement.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/E/GL-21_Grenadier_Battlement
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4033,7 +4291,7 @@ The HMG Emplacement is a Stratagem that deploys a static, manually operated mach
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/e-mg-101-hmg-emplacement.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/E/MG-101_HMG_Emplacement
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4086,7 +4344,7 @@ The Eagle 110mm Rocket Pods is an Offensive Stratagem that deploys an Eagle to s
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P1（projectile）
+#### 1. S P6（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -4109,7 +4367,7 @@ The Eagle 110mm Rocket Pods is an Offensive Stratagem that deploys an Eagle to s
 | `forces.push` | 15 |
 
 
-#### 2. S P1 IE（explosion）
+#### 2. S P6 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -4147,7 +4405,7 @@ The Eagle 110mm Rocket Pods is an Offensive Stratagem that deploys an Eagle to s
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-110mm-rocket-pods.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_110mm_Rocket_Pods
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4203,7 +4461,7 @@ The Eagle 500kg Bomb is an Offensive Stratagem that deploys an Eagle to drop an 
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P（projectile）
+#### 1. S P5（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -4226,7 +4484,7 @@ The Eagle 500kg Bomb is an Offensive Stratagem that deploys an Eagle to drop an 
 | `forces.push` | 15 |
 
 
-#### 2. S P E（explosion）
+#### 2. S P5 E（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -4246,7 +4504,7 @@ The Eagle 500kg Bomb is an Offensive Stratagem that deploys an Eagle to drop an 
 | `forces.push` | 40 |
 
 
-#### 3. S P IE（explosion）
+#### 3. S P5 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -4284,7 +4542,7 @@ The Eagle 500kg Bomb is an Offensive Stratagem that deploys an Eagle to drop an 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-500kg-bomb.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_500kg_Bomb
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4343,7 +4601,7 @@ The Eagle Airstrike is an Offensive Stratagem that deploys an Eagle to release a
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P2（projectile）
+#### 1. S P7（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -4366,7 +4624,7 @@ The Eagle Airstrike is an Offensive Stratagem that deploys an Eagle to release a
 | `forces.push` | 15 |
 
 
-#### 2. S P2 IE（explosion）
+#### 2. S P7 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -4404,7 +4662,7 @@ The Eagle Airstrike is an Offensive Stratagem that deploys an Eagle to release a
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-airstrike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Airstrike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4463,7 +4721,7 @@ The Eagle Cluster Bomb is an Offensive Stratagem that deploys an Eagle to carpet
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P4（projectile）
+#### 1. S P9（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -4486,7 +4744,7 @@ The Eagle Cluster Bomb is an Offensive Stratagem that deploys an Eagle to carpet
 | `forces.push` | 15 |
 
 
-#### 2. S P4 E（explosion）
+#### 2. S P9 E（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -4567,7 +4825,7 @@ The Eagle Cluster Bomb is an Offensive Stratagem that deploys an Eagle to carpet
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-cluster-bomb.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Cluster_Bomb
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4639,7 +4897,7 @@ The Eagle Fly By is an offensive stratagem that deploys an Eagle that flies over
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-fly-by.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Fly_By
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4698,7 +4956,7 @@ The Eagle Gas Airstrike is an Offensive Stratagem that deploys an Eagle to relea
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P6（projectile）
+#### 1. S P11（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -4721,7 +4979,7 @@ The Eagle Gas Airstrike is an Offensive Stratagem that deploys an Eagle to relea
 | `forces.push` | 15 |
 
 
-#### 2. S P6 IE（explosion）
+#### 2. S P11 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -4795,7 +5053,7 @@ The Eagle Gas Airstrike is an Offensive Stratagem that deploys an Eagle to relea
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-gas-airstrike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Gas_Airstrike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4857,7 +5115,7 @@ The Eagle Napalm Airstrike is an Offensive Stratagem that deploys an Eagle to re
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P3（projectile）
+#### 1. S P8（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -4880,7 +5138,7 @@ The Eagle Napalm Airstrike is an Offensive Stratagem that deploys an Eagle to re
 | `forces.push` | 15 |
 
 
-#### 2. S P3 IE（explosion）
+#### 2. S P8 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -4954,7 +5212,7 @@ The Eagle Napalm Airstrike is an Offensive Stratagem that deploys an Eagle to re
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-napalm-airstrike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Napalm_Airstrike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -4967,7 +5225,7 @@ The Eagle Napalm Airstrike is an Offensive Stratagem that deploys an Eagle to re
 
 ### 简介
 
-The Eagle Rearm Stratagem is used to send the Eagle back to the Super Destroyer to replenish its munitions. It is only available when the Helldiver doesn't have their maximum capacity of eagle stratagems loaded in Eagle 1.
+The Eagle Rearm Stratagem orders Eagle 1 to return to the Super Destroyer to replenish the Eagle's munitions. It becomes available once the Helldiver has used at least one charge of any Eagle Stratagem.
 
 ### 主要属性
 
@@ -5003,7 +5261,7 @@ The Eagle Rearm Stratagem is used to send the Eagle back to the Super Destroyer 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-rearm.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Rearm
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5062,7 +5320,7 @@ The Eagle Smoke Strike is an Offensive Stratagem that deploys an Eagle to create
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P5（projectile）
+#### 1. S P10（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -5085,7 +5343,7 @@ The Eagle Smoke Strike is an Offensive Stratagem that deploys an Eagle to create
 | `forces.push` | 15 |
 
 
-#### 2. S P5 IE（explosion）
+#### 2. S P10 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -5123,7 +5381,7 @@ The Eagle Smoke Strike is an Offensive Stratagem that deploys an Eagle to create
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-smoke-strike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Smoke_Strike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5240,7 +5498,7 @@ The Eagle Strafing Run is an Offensive Stratagem that deploys an Eagle to fire a
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eagle-strafing-run.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Eagle_Strafing_Run
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5374,7 +5632,7 @@ The EAT-17 Expendable Anti-Tank (abbreviated as EAT) is a Stratagem that calls d
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eat-17-expendable-anti-tank.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/EAT-17_Expendable_Anti-Tank
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5504,7 +5762,7 @@ The EAT-411 Leveller is a Stratagem that calls down a single disposable large ar
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eat-411-leveller.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/EAT-411_Leveller
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5713,7 +5971,7 @@ The EAT-700 Expendable Napalm or NEAT for short is a Stratagem that calls down 2
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/eat-700-expendable-napalm.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/EAT-700_Expendable_Napalm
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -5780,7 +6038,27 @@ The EXO-45 Patriot Exosuit is an Exosuit Stratagem featuring a rocket pod on the
 | `forces.push` | 12 |
 
 
-#### 2. P6（projectile）
+#### 2. MLS-4X BACKBLAST E（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 5 |
+| `damage.durable` | 5 |
+| `damage.type` | Explosion |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 1 |
+| `area.outerRadiusM` | 2 |
+| `area.shockwaveRadiusM` | 3 |
+| `forces.demolition` | 10 |
+| `forces.stagger` | 20 |
+| `forces.push` | 10 |
+
+
+#### 3. P6（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -5803,7 +6081,7 @@ The EXO-45 Patriot Exosuit is an Exosuit Stratagem featuring a rocket pod on the
 | `forces.push` | 25 |
 
 
-#### 3. P6 IE（explosion）
+#### 4. P6 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -5821,26 +6099,6 @@ The EXO-45 Patriot Exosuit is an Exosuit Stratagem featuring a rocket pod on the
 | `forces.demolition` | 30 |
 | `forces.stagger` | 60 |
 | `forces.push` | 70 |
-
-
-#### 4. MLS-4X BACKBLAST E（explosion）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 5 |
-| `damage.durable` | 5 |
-| `damage.type` | Explosion |
-| `penetration.direct` | — |
-| `penetration.slightAngle` | — |
-| `penetration.largeAngle` | — |
-| `penetration.extremeAngle` | — |
-| `projectile` | — |
-| `area.innerRadiusM` | 1 |
-| `area.outerRadiusM` | 2 |
-| `area.shockwaveRadiusM` | 3 |
-| `forces.demolition` | 10 |
-| `forces.stagger` | 20 |
-| `forces.push` | 10 |
 
 
 #### 5. Exosuit Stomp（other）
@@ -5899,7 +6157,7 @@ The EXO-45 Patriot Exosuit is an Exosuit Stratagem featuring a rocket pod on the
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/exo-45-patriot-exosuit.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/EXO-45_Patriot_Exosuit
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6042,7 +6300,7 @@ The EXO-49 Emancipator Exosuit is an Exosuit Stratagem featuring 2 dual autocann
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/exo-49-emancipator-exosuit.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/EXO-49_Emancipator_Exosuit
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6084,7 +6342,79 @@ The EXO-51 Lumberer Exosuit is an Exosuit Stratagem featuring an anti-tank canno
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. P8（projectile）
+#### 1. SWP LUMBERER EXOSUIT S（spray）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 8 |
+| `damage.durable` | 8 |
+| `damage.type` | Fire |
+| `penetration.direct` | heavy |
+| `penetration.slightAngle` | heavy |
+| `penetration.largeAngle` | heavy |
+| `penetration.extremeAngle` | heavy |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | 10 |
+| `forces.stagger` | 5 |
+| `forces.push` | 5 |
+
+
+#### 2. Fire（status）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 100 |
+| `damage.durable` | 100 |
+| `damage.type` | Fire |
+| `penetration.direct` | heavy |
+| `penetration.slightAngle` | heavy |
+| `penetration.largeAngle` | heavy |
+| `penetration.extremeAngle` | unarmored |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | 0 |
+| `forces.stagger` | 0 |
+| `forces.push` | 0 |
+
+
+#### 3. Fire Panic（status）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | — |
+| `damage.durable` | — |
+| `damage.type` | — |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | — |
+| `forces.stagger` | — |
+| `forces.push` | — |
+
+
+#### 4. FlamerSlowed（status）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | — |
+| `damage.durable` | — |
+| `damage.type` | — |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | — |
+| `forces.stagger` | — |
+| `forces.push` | — |
+
+
+#### 5. P8（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -6107,7 +6437,7 @@ The EXO-51 Lumberer Exosuit is an Exosuit Stratagem featuring an anti-tank canno
 | `forces.push` | 25 |
 
 
-#### 2. P8 IE（explosion）
+#### 6. P8 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -6125,78 +6455,6 @@ The EXO-51 Lumberer Exosuit is an Exosuit Stratagem featuring an anti-tank canno
 | `forces.demolition` | 30 |
 | `forces.stagger` | 60 |
 | `forces.push` | 40 |
-
-
-#### 3. LUMBERER FLAMETHROWER S（spray）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 8 |
-| `damage.durable` | 8 |
-| `damage.type` | Fire |
-| `penetration.direct` | heavy |
-| `penetration.slightAngle` | heavy |
-| `penetration.largeAngle` | heavy |
-| `penetration.extremeAngle` | heavy |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | 10 |
-| `forces.stagger` | 5 |
-| `forces.push` | 5 |
-
-
-#### 4. Fire（status）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 100 |
-| `damage.durable` | 100 |
-| `damage.type` | Fire |
-| `penetration.direct` | heavy |
-| `penetration.slightAngle` | heavy |
-| `penetration.largeAngle` | heavy |
-| `penetration.extremeAngle` | unarmored |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | 0 |
-| `forces.stagger` | 0 |
-| `forces.push` | 0 |
-
-
-#### 5. Fire Panic（status）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | — |
-| `damage.durable` | — |
-| `damage.type` | — |
-| `penetration.direct` | — |
-| `penetration.slightAngle` | — |
-| `penetration.largeAngle` | — |
-| `penetration.extremeAngle` | — |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | — |
-| `forces.stagger` | — |
-| `forces.push` | — |
-
-
-#### 6. FlamerSlowed（status）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | — |
-| `damage.durable` | — |
-| `damage.type` | — |
-| `penetration.direct` | — |
-| `penetration.slightAngle` | — |
-| `penetration.largeAngle` | — |
-| `penetration.extremeAngle` | — |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | — |
-| `forces.stagger` | — |
-| `forces.push` | — |
 
 
 #### 7. Exosuit Stomp（other）
@@ -6255,7 +6513,7 @@ The EXO-51 Lumberer Exosuit is an Exosuit Stratagem featuring an anti-tank canno
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/exo-51-lumberer-exosuit.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/EXO-51_Lumberer_Exosuit
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6394,7 +6652,7 @@ The EXO-55 Breakthrough Exosuit is an Exosuit Stratagem featuring a heavy flak c
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/exo-55-breakthrough-exosuit.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/EXO-55_Breakthrough_Exosuit
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6512,7 +6770,7 @@ The FAF-14 Spear (often shortened to the Spear) is a reloadable anti-tank Suppor
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/faf-14-spear.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/FAF-14_Spear
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6665,7 +6923,7 @@ The FLAM-40 Flamethrower is a Support weapon capable of projecting flames severa
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/flam-40-flamethrower.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/FLAM-40_Flamethrower
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6732,7 +6990,7 @@ The FX-12 Shield Generator Relay is a static defensive stratagem that projects a
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/fx-12-shield-generator-relay.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/FX-12_Shield_Generator_Relay
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6853,7 +7111,7 @@ The Grenade Launcher is a Stratagem that calls down a Support Weapon capable of 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/gl-21-grenade-launcher.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/GL-21_Grenade_Launcher
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -6968,7 +7226,7 @@ The GL-28 Belt-Fed Grenade Launcher (BFGL) is a Stratagem that calls down a Supp
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/gl-28-belt-fed-grenade-launcher.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/GL-28_Belt-Fed_Grenade_Launcher
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7123,7 +7381,7 @@ The GL-52 De-Escalator is a Stratagem that calls down a Support Weapon capable o
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/gl-52-de-escalator.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/GL-52_De-Escalator
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7306,7 +7564,7 @@ The GR-8 Recoilless Rifle (abbreviated as RR) is a reloadable anti-tank Support 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/gr-8-recoilless-rifle.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/GR-8_Recoilless_Rifle
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7379,7 +7637,7 @@ The NUX-223 Hellbomb is a standard-issue Stratagem, available to all Helldivers 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/nux-223-hellbomb.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/NUX-223_Hellbomb
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7428,7 +7686,7 @@ The Hive Breaker Drill Stratagem is only available on the Nuke Nursery mission a
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/hive-breaker-drill.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Hive_Breaker_Drill
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7494,7 +7752,7 @@ The Hover Pack is a backpack stratagem. When activated, it propels the wearer in
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/lift-860-hover-pack.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/LIFT-860_Hover_Pack
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7590,7 +7848,7 @@ The LAS-44 Nova is a Support Weapon that deploys a high-powered, energy-based sn
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/las-44-nova.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/LAS-44_Nova
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7704,7 +7962,7 @@ The Laser Cannon is a heat-based support weapon that fires a sustained beam of e
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/las-98-laser-cannon.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/LAS-98_Laser_Cannon
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7816,7 +8074,7 @@ The Quasar Cannon is an energy-based anti-tank Support Weapon Stratagem.
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/las-99-quasar-cannon.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/LAS-99_Quasar_Cannon
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7920,7 +8178,7 @@ The Warp Pack significantly increases the wearer's mobility. When activated, Hel
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/lift-182-warp-pack.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/LIFT-182_Warp_Pack
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -7986,7 +8244,7 @@ The Jump Pack significantly increases the wearer's mobility. When activated, the
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/lift-850-jump-pack.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/LIFT-850_Jump_Pack
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8033,7 +8291,7 @@ Reinforcement Pods is a Commando Mission exclusive Optional Objective in Helldiv
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/reinforcement-pods.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Reinforcement_Pods
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8126,7 +8384,7 @@ The M-1000 Maxigun is a Stratagem that calls down a Support Weapon, consisting o
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/m-1000-maxigun.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/M-1000_Maxigun
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8207,7 +8465,7 @@ The M-102 Gunner FRV is a Stratagem that deploys a four-wheeled ground vehicle w
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/m-102-gunner-frv.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/M-102_Gunner_FRV
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8288,7 +8546,7 @@ The M-103 Supply FRV is a Stratagem that deploys a four-wheeled ground vehicle, 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/m-103-supply-frv.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/M-103_Supply_FRV
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8435,7 +8693,7 @@ The M-104 Incinerator FRV is a Stratagem that deploys an armored four-wheeled gr
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/m-104-incinerator-frv.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/M-104_Incinerator_FRV
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8536,7 +8794,7 @@ The Stalwart is a Stratagem which calls down a Support Weapon which specializes 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/m-105-stalwart.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/M-105_Stalwart
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8625,7 +8883,7 @@ The MD-17 Anti-Tank Mines (simply known as AT Mines) are a defensive Stratagem w
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/md-17-anti-tank-mines.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MD-17_Anti-Tank_Mines
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8714,7 +8972,7 @@ The MD-6 Anti-Personnel Minefield is a defensive stratagem that blankets a rough
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/md-6-anti-personnel-minefield.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MD-6_Anti-Personnel_Minefield
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8839,7 +9097,7 @@ The Gas Mines are a Stratagem that deploys a minefield which releases toxic gas 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/md-8-gas-mines.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MD-8_Gas_Mines
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -8949,7 +9207,7 @@ The MD-I4 Incendiary Mines are a defensive stratagem that blankets a roughly 25-
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/md-i4-incendiary-mines.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MD-I4_Incendiary_Mines
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9049,7 +9307,7 @@ The MG-206 Heavy Machine Gun (abbreviated as HMG) is a Stratagem which calls a S
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/mg-206-heavy-machine-gun.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MG-206_Heavy_Machine_Gun
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9150,7 +9408,7 @@ The MG-43 Machine Gun is a Stratagem that calls down a Support Weapon capable of
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/mg-43-machine-gun.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MG-43_Machine_Gun
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9240,7 +9498,7 @@ The MGX-42 Bullet Storm is a Stratagem which calls down a pair of disposable Sup
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/mgx-42-bullet-storm.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MGX-42_Bullet_Storm
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9372,7 +9630,7 @@ The Commando is a disposable four-barrel anti-tank rocket launcher Support Weapo
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/mls-4x-commando.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MLS-4X_Commando
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9417,27 +9675,7 @@ The MS-11 Solo Silo is a unique, expendable Utility Stratagem with two component
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. SOLO SILO E（explosion）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 2500 |
-| `damage.durable` | 2500 |
-| `damage.type` | Explosion |
-| `penetration.direct` | — |
-| `penetration.slightAngle` | — |
-| `penetration.largeAngle` | — |
-| `penetration.extremeAngle` | — |
-| `projectile` | — |
-| `area.innerRadiusM` | 10 |
-| `area.outerRadiusM` | 25 |
-| `area.shockwaveRadiusM` | 35 |
-| `forces.demolition` | 40 |
-| `forces.stagger` | 100 |
-| `forces.push` | 40 |
-
-
-#### 2. SOLO SILO EImpact（explosion）
+#### 1. SOLO SILO EImpact（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -9452,6 +9690,26 @@ The MS-11 Solo Silo is a unique, expendable Utility Stratagem with two component
 | `area.innerRadiusM` | 3 |
 | `area.outerRadiusM` | 6 |
 | `area.shockwaveRadiusM` | 6 |
+| `forces.demolition` | 40 |
+| `forces.stagger` | 100 |
+| `forces.push` | 40 |
+
+
+#### 2. SOLO SILO E（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 2500 |
+| `damage.durable` | 2500 |
+| `damage.type` | Explosion |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 10 |
+| `area.outerRadiusM` | 25 |
+| `area.shockwaveRadiusM` | 35 |
 | `forces.demolition` | 40 |
 | `forces.stagger` | 100 |
 | `forces.push` | 40 |
@@ -9475,7 +9733,7 @@ The MS-11 Solo Silo is a unique, expendable Utility Stratagem with two component
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/ms-11-solo-silo.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/MS-11_Solo_Silo
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9538,7 +9796,7 @@ The Orbital 120mm HE Barrage is an offensive stratagem which fires 5-6 salvos of
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P18（projectile）
+#### 1. S P23（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -9561,7 +9819,7 @@ The Orbital 120mm HE Barrage is an offensive stratagem which fires 5-6 salvos of
 | `forces.push` | 20 |
 
 
-#### 2. S P18 IE（explosion）
+#### 2. S P23 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -9599,7 +9857,7 @@ The Orbital 120mm HE Barrage is an offensive stratagem which fires 5-6 salvos of
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-120mm-he-barrage.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_120mm_HE_Barrage
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9662,7 +9920,7 @@ The Orbital 380mm HE Barrage is an offensive stratagem firing 5-6 salvos of 3 sh
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P22（projectile）
+#### 1. S P27（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -9685,7 +9943,7 @@ The Orbital 380mm HE Barrage is an offensive stratagem firing 5-6 salvos of 3 sh
 | `forces.push` | 20 |
 
 
-#### 2. S P22 IE（explosion）
+#### 2. S P27 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -9723,7 +9981,7 @@ The Orbital 380mm HE Barrage is an offensive stratagem firing 5-6 salvos of 3 sh
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-380mm-he-barrage.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_380mm_HE_Barrage
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9780,7 +10038,7 @@ The Orbital Airburst Strike is an offensive Stratagem in Helldivers 2, designed 
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P15（projectile）
+#### 1. S P20（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -9803,7 +10061,7 @@ The Orbital Airburst Strike is an offensive Stratagem in Helldivers 2, designed 
 | `forces.push` | 15 |
 
 
-#### 2. S P15 IE（explosion）
+#### 2. S P20 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -9884,7 +10142,7 @@ The Orbital Airburst Strike is an offensive Stratagem in Helldivers 2, designed 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-airburst-strike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Airburst_Strike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -9954,7 +10212,7 @@ The Orbital Confetti is an offensive stratagem that shoots orbital rounds filled
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-confetti.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Confetti
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10005,7 +10263,7 @@ The Orbital EMS Strike is a powerful utility Stratagem, useful for locking down 
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P25（projectile）
+#### 1. S P30（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10028,7 +10286,7 @@ The Orbital EMS Strike is a powerful utility Stratagem, useful for locking down 
 | `forces.push` | 15 |
 
 
-#### 2. S P25 IE（explosion）
+#### 2. S P30 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -10084,7 +10342,7 @@ The Orbital EMS Strike is a powerful utility Stratagem, useful for locking down 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-ems-strike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_EMS_Strike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10135,7 +10393,7 @@ The Orbital Gas Strike is an offensive orbital Stratagem that disperses lingerin
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P14（projectile）
+#### 1. S P19（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10158,7 +10416,7 @@ The Orbital Gas Strike is an offensive orbital Stratagem that disperses lingerin
 | `forces.push` | 15 |
 
 
-#### 2. S P14 IE（explosion）
+#### 2. S P19 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -10232,7 +10490,7 @@ The Orbital Gas Strike is an offensive orbital Stratagem that disperses lingerin
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-gas-strike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Gas_Strike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10292,7 +10550,7 @@ The Orbital Gatling Barrage or OGB for short is an offensive stratagem that deli
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P16（projectile）
+#### 1. S P21（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10315,7 +10573,7 @@ The Orbital Gatling Barrage or OGB for short is an offensive stratagem that deli
 | `forces.push` | 3 |
 
 
-#### 2. S P16 IE（explosion）
+#### 2. S P21 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -10335,7 +10593,7 @@ The Orbital Gatling Barrage or OGB for short is an offensive stratagem that deli
 | `forces.push` | 5 |
 
 
-#### 3. S P17（projectile）
+#### 3. S P22（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10376,7 +10634,7 @@ The Orbital Gatling Barrage or OGB for short is an offensive stratagem that deli
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-gatling-barrage.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Gatling_Barrage
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10421,7 +10679,7 @@ The Orbital Illumination Flare is a deprecated Stratagem that was never able to 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-illumination-flare.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Illumination_Flare
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10526,7 +10784,7 @@ The Orbital Laser also known as Laser is an offensive stratagem that fires a sin
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-laser.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Laser
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10589,7 +10847,7 @@ The Orbital Napalm Barrage, also known as the ONB, is an offensive orbital Strat
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P20（projectile）
+#### 1. S P25（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10612,7 +10870,7 @@ The Orbital Napalm Barrage, also known as the ONB, is an offensive orbital Strat
 | `forces.push` | 15 |
 
 
-#### 2. S P20 IE（explosion）
+#### 2. S P25 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -10686,7 +10944,7 @@ The Orbital Napalm Barrage, also known as the ONB, is an offensive orbital Strat
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-napalm-barrage.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Napalm_Barrage
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10745,7 +11003,7 @@ The Orbital Precision Strike, abbreviated as OPS, is a Stratagem in the Bridge c
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P13（projectile）
+#### 1. S P18（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10768,7 +11026,7 @@ The Orbital Precision Strike, abbreviated as OPS, is a Stratagem in the Bridge c
 | `forces.push` | 20 |
 
 
-#### 2. S P13 IE（explosion）
+#### 2. S P18 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -10805,7 +11063,7 @@ The Orbital Precision Strike, abbreviated as OPS, is a Stratagem in the Bridge c
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-precision-strike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Precision_Strike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10855,7 +11113,7 @@ The Orbital Railcannon Strike, also known as the ORC or ORS, is an offensive str
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P26（projectile）
+#### 1. S P31（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10878,7 +11136,7 @@ The Orbital Railcannon Strike, also known as the ORC or ORS, is an offensive str
 | `forces.push` | 35 |
 
 
-#### 2. S P26 E（explosion）
+#### 2. S P31 E（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -10916,7 +11174,7 @@ The Orbital Railcannon Strike, also known as the ORC or ORS, is an offensive str
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-railcannon-strike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Railcannon_Strike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -10967,7 +11225,7 @@ The Orbital Smoke Strike is a Stratagem that creates a large smokescreen to prov
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P24（projectile）
+#### 1. S P29（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -10990,7 +11248,7 @@ The Orbital Smoke Strike is a Stratagem that creates a large smokescreen to prov
 | `forces.push` | 15 |
 
 
-#### 2. S P5 IE（explosion）
+#### 2. S P10 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -11028,7 +11286,7 @@ The Orbital Smoke Strike is a Stratagem that creates a large smokescreen to prov
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-smoke-strike.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Smoke_Strike
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11091,7 +11349,7 @@ The Orbital Walking Barrage is an offensive Stratagem which fires several salvos
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P22（projectile）
+#### 1. S P27（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -11114,7 +11372,7 @@ The Orbital Walking Barrage is an offensive Stratagem which fires several salvos
 | `forces.push` | 20 |
 
 
-#### 2. S P22 IE（explosion）
+#### 2. S P27 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -11152,7 +11410,7 @@ The Orbital Walking Barrage is an offensive Stratagem which fires several salvos
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/orbital-walking-barrage.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Orbital_Walking_Barrage
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11334,7 +11592,7 @@ The PLAS-45 Epoch is an energy-based plasma Support Weapon Stratagem with Heavy 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/plas-45-epoch.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/PLAS-45_Epoch
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11383,7 +11641,7 @@ The Portable Comms Relay Stratagem is only available during one of the Infiltrat
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/portable-comms-relay.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Portable_Comms_Relay
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11432,7 +11690,7 @@ The Prospecting Drill Stratagem is only available during the Conduct Geological 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/prospecting-drill.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Prospecting_Drill
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11480,7 +11738,7 @@ The Reinforcement is a standard-issue Stratagem, available to all Helldivers reg
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/reinforce.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Reinforce
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11539,7 +11797,7 @@ The Resupply Stratagem allows Helldivers to call down a Hellpod with 4 Supply Bo
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/resupply.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Resupply
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11786,7 +12044,7 @@ The RL-77 Airburst Rocket Launcher, also known as the ABRL, is a Support Weapon 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/rl-77-airburst-rocket-launcher.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/RL-77_Airburst_Rocket_Launcher
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -11925,7 +12183,7 @@ The RS-422 Railgun is a Stratagem which calls down a Support Weapon that fires h
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/rs-422-railgun.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/RS-422_Railgun
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12080,7 +12338,7 @@ The S-11 Speargun is a Stratagem which calls down a Support Weapon that fires pr
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/s-11-speargun.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/S-11_Speargun
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12113,7 +12371,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 
 ### 攻击模式、伤害与穿甲
 
-#### 1. S P10（projectile）
+#### 1. S P12（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -12136,172 +12394,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 | `forces.push` | 20 |
 
 
-#### 2. S P10 IE（explosion）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 10000 |
-| `damage.durable` | 10000 |
-| `damage.type` | Explosion |
-| `penetration.direct` | — |
-| `penetration.slightAngle` | — |
-| `penetration.largeAngle` | — |
-| `penetration.extremeAngle` | — |
-| `projectile` | — |
-| `area.innerRadiusM` | 17 |
-| `area.outerRadiusM` | 25 |
-| `area.shockwaveRadiusM` | 45 |
-| `forces.demolition` | 60 |
-| `forces.stagger` | 50 |
-| `forces.push` | 100 |
-
-
-#### 3. S P11（projectile）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 4000 |
-| `damage.durable` | 4000 |
-| `damage.type` | Ballistic |
-| `penetration.direct` | anti_tank_iv |
-| `penetration.slightAngle` | anti_tank_iii |
-| `penetration.largeAngle` | anti_tank_ii |
-| `penetration.extremeAngle` | anti_tank_ii |
-| `projectile.pellets` | — |
-| `projectile.massG` | 70000 |
-| `projectile.initialVelocityMps` | 300 |
-| `projectile.dragFactorPct` | — |
-| `projectile.gravityFactorPct` | 1000 |
-| `projectile.penetrationSlowdownPct` | 25 |
-| `area` | — |
-| `forces.demolition` | 50 |
-| `forces.stagger` | 50 |
-| `forces.push` | 20 |
-
-
-#### 4. S P11 IE（explosion）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 250 |
-| `damage.durable` | 250 |
-| `damage.type` | Explosion |
-| `penetration.direct` | — |
-| `penetration.slightAngle` | — |
-| `penetration.largeAngle` | — |
-| `penetration.extremeAngle` | — |
-| `projectile` | — |
-| `area.innerRadiusM` | 1.60000002 |
-| `area.outerRadiusM` | 13 |
-| `area.shockwaveRadiusM` | 20 |
-| `forces.demolition` | 30 |
-| `forces.stagger` | 50 |
-| `forces.push` | 40 |
-
-
-#### 5. BurningHeavy（status）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 200 |
-| `damage.durable` | 200 |
-| `damage.type` | Fire |
-| `penetration.direct` | heavy |
-| `penetration.slightAngle` | heavy |
-| `penetration.largeAngle` | heavy |
-| `penetration.extremeAngle` | unarmored |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | 0 |
-| `forces.stagger` | 0 |
-| `forces.push` | 0 |
-
-
-#### 6. Fire（status）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 100 |
-| `damage.durable` | 100 |
-| `damage.type` | Fire |
-| `penetration.direct` | heavy |
-| `penetration.slightAngle` | heavy |
-| `penetration.largeAngle` | heavy |
-| `penetration.extremeAngle` | unarmored |
-| `projectile` | — |
-| `area` | — |
-| `forces.demolition` | 0 |
-| `forces.stagger` | 0 |
-| `forces.push` | 0 |
-
-
-#### 7. S P12（projectile）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 4000 |
-| `damage.durable` | 4000 |
-| `damage.type` | Ballistic |
-| `penetration.direct` | anti_tank_iv |
-| `penetration.slightAngle` | anti_tank_iii |
-| `penetration.largeAngle` | anti_tank_ii |
-| `penetration.extremeAngle` | anti_tank_ii |
-| `projectile.pellets` | — |
-| `projectile.massG` | 70000 |
-| `projectile.initialVelocityMps` | 300 |
-| `projectile.dragFactorPct` | — |
-| `projectile.gravityFactorPct` | 1000 |
-| `projectile.penetrationSlowdownPct` | 25 |
-| `area` | — |
-| `forces.demolition` | 50 |
-| `forces.stagger` | 50 |
-| `forces.push` | 20 |
-
-
-#### 8. S P12 IE（explosion）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | — |
-| `damage.durable` | — |
-| `damage.type` | — |
-| `penetration.direct` | — |
-| `penetration.slightAngle` | — |
-| `penetration.largeAngle` | — |
-| `penetration.extremeAngle` | — |
-| `projectile` | — |
-| `area.innerRadiusM` | 13 |
-| `area.outerRadiusM` | 13 |
-| `area.shockwaveRadiusM` | 0 |
-| `forces.demolition` | — |
-| `forces.stagger` | — |
-| `forces.push` | — |
-
-
-#### 9. S P7（projectile）
-
-| 字段 | 数值 |
-|---|---|
-| `damage.standard` | 4000 |
-| `damage.durable` | 4000 |
-| `damage.type` | Ballistic |
-| `penetration.direct` | anti_tank_iv |
-| `penetration.slightAngle` | anti_tank_iii |
-| `penetration.largeAngle` | anti_tank_ii |
-| `penetration.extremeAngle` | anti_tank_ii |
-| `projectile.pellets` | — |
-| `projectile.massG` | 70000 |
-| `projectile.initialVelocityMps` | 300 |
-| `projectile.dragFactorPct` | — |
-| `projectile.gravityFactorPct` | 1000 |
-| `projectile.penetrationSlowdownPct` | 25 |
-| `area` | — |
-| `forces.demolition` | 50 |
-| `forces.stagger` | 50 |
-| `forces.push` | 20 |
-
-
-#### 10. S P7 IE（explosion）
+#### 2. S P12 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -12321,7 +12414,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 | `forces.push` | 0 |
 
 
-#### 11. Stun Medium（status）
+#### 3. Stun Medium（status）
 
 | 字段 | 数值 |
 |---|---|
@@ -12339,7 +12432,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 | `forces.push` | — |
 
 
-#### 12. S P8（projectile）
+#### 4. S P13（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -12362,7 +12455,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 | `forces.push` | 20 |
 
 
-#### 13. S P8 IE（explosion）
+#### 5. S P13 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -12382,7 +12475,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 | `forces.push` | 60 |
 
 
-#### 14. S P9（projectile）
+#### 6. S P14（projectile）
 
 | 字段 | 数值 |
 |---|---|
@@ -12405,7 +12498,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 | `forces.push` | 20 |
 
 
-#### 15. S P9 IE（explosion）
+#### 7. S P14 IE（explosion）
 
 | 字段 | 数值 |
 |---|---|
@@ -12425,6 +12518,171 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 | `forces.push` | 40 |
 
 
+#### 8. S P15（projectile）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 4000 |
+| `damage.durable` | 4000 |
+| `damage.type` | Ballistic |
+| `penetration.direct` | anti_tank_iv |
+| `penetration.slightAngle` | anti_tank_iii |
+| `penetration.largeAngle` | anti_tank_ii |
+| `penetration.extremeAngle` | anti_tank_ii |
+| `projectile.pellets` | — |
+| `projectile.massG` | 70000 |
+| `projectile.initialVelocityMps` | 300 |
+| `projectile.dragFactorPct` | — |
+| `projectile.gravityFactorPct` | 1000 |
+| `projectile.penetrationSlowdownPct` | 25 |
+| `area` | — |
+| `forces.demolition` | 50 |
+| `forces.stagger` | 50 |
+| `forces.push` | 20 |
+
+
+#### 9. S P15 IE（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 10000 |
+| `damage.durable` | 10000 |
+| `damage.type` | Explosion |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 17 |
+| `area.outerRadiusM` | 25 |
+| `area.shockwaveRadiusM` | 45 |
+| `forces.demolition` | 60 |
+| `forces.stagger` | 50 |
+| `forces.push` | 100 |
+
+
+#### 10. S P16（projectile）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 4000 |
+| `damage.durable` | 4000 |
+| `damage.type` | Ballistic |
+| `penetration.direct` | anti_tank_iv |
+| `penetration.slightAngle` | anti_tank_iii |
+| `penetration.largeAngle` | anti_tank_ii |
+| `penetration.extremeAngle` | anti_tank_ii |
+| `projectile.pellets` | — |
+| `projectile.massG` | 70000 |
+| `projectile.initialVelocityMps` | 300 |
+| `projectile.dragFactorPct` | — |
+| `projectile.gravityFactorPct` | 1000 |
+| `projectile.penetrationSlowdownPct` | 25 |
+| `area` | — |
+| `forces.demolition` | 50 |
+| `forces.stagger` | 50 |
+| `forces.push` | 20 |
+
+
+#### 11. S P16 IE（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 250 |
+| `damage.durable` | 250 |
+| `damage.type` | Explosion |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 1.60000002 |
+| `area.outerRadiusM` | 13 |
+| `area.shockwaveRadiusM` | 20 |
+| `forces.demolition` | 30 |
+| `forces.stagger` | 50 |
+| `forces.push` | 40 |
+
+
+#### 12. BurningHeavy（status）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 200 |
+| `damage.durable` | 200 |
+| `damage.type` | Fire |
+| `penetration.direct` | heavy |
+| `penetration.slightAngle` | heavy |
+| `penetration.largeAngle` | heavy |
+| `penetration.extremeAngle` | unarmored |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | 0 |
+| `forces.stagger` | 0 |
+| `forces.push` | 0 |
+
+
+#### 13. Fire（status）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 100 |
+| `damage.durable` | 100 |
+| `damage.type` | Fire |
+| `penetration.direct` | heavy |
+| `penetration.slightAngle` | heavy |
+| `penetration.largeAngle` | heavy |
+| `penetration.extremeAngle` | unarmored |
+| `projectile` | — |
+| `area` | — |
+| `forces.demolition` | 0 |
+| `forces.stagger` | 0 |
+| `forces.push` | 0 |
+
+
+#### 14. S P17（projectile）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | 4000 |
+| `damage.durable` | 4000 |
+| `damage.type` | Ballistic |
+| `penetration.direct` | anti_tank_iv |
+| `penetration.slightAngle` | anti_tank_iii |
+| `penetration.largeAngle` | anti_tank_ii |
+| `penetration.extremeAngle` | anti_tank_ii |
+| `projectile.pellets` | — |
+| `projectile.massG` | 70000 |
+| `projectile.initialVelocityMps` | 300 |
+| `projectile.dragFactorPct` | — |
+| `projectile.gravityFactorPct` | 1000 |
+| `projectile.penetrationSlowdownPct` | 25 |
+| `area` | — |
+| `forces.demolition` | 50 |
+| `forces.stagger` | 50 |
+| `forces.push` | 20 |
+
+
+#### 15. S P17 IE（explosion）
+
+| 字段 | 数值 |
+|---|---|
+| `damage.standard` | — |
+| `damage.durable` | — |
+| `damage.type` | — |
+| `penetration.direct` | — |
+| `penetration.slightAngle` | — |
+| `penetration.largeAngle` | — |
+| `penetration.extremeAngle` | — |
+| `projectile` | — |
+| `area.innerRadiusM` | 13 |
+| `area.outerRadiusM` | 13 |
+| `area.shockwaveRadiusM` | 0 |
+| `forces.demolition` | — |
+| `forces.stagger` | — |
+| `forces.push` | — |
+
+
 ### 获取方式
 
 | 字段 | 数值 |
@@ -12442,7 +12700,7 @@ SEAF Artillery is a generic Optional Objective consisting of a large, stationary
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/seaf-artillery.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/SEAF_Artillery
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12491,7 +12749,7 @@ A Seismic Probe Stratagem is Seismic Probe fitted into a Hellpod. It is preprogr
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/seismic-probe.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Seismic_Probe
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12557,7 +12815,7 @@ The SH-20 Ballistic Shield Backpack or Ballistic Shield for short is a Stratagem
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/sh-20-ballistic-shield-backpack.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/SH-20_Ballistic_Shield_Backpack
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12600,8 +12858,8 @@ The SH-32 Shield Generator Pack, also known as the Shield Pack, is a backpack st
 | `shipModules\[2\].department` | bridge |
 | `shipModules\[2\].module` | Morale Augmentation |
 | `shipModules\[2\].effect` | Reduces cooldown time for all Stratagems by 5%. |
-| `backpack.health` | 200 |
-| `backpack.armor` | unarmored |
+| `backpack.health` | — |
+| `backpack.armor` | — |
 | `backpack.capacity` | — |
 
 
@@ -12623,7 +12881,7 @@ The SH-32 Shield Generator Pack, also known as the Shield Pack, is a backpack st
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/sh-32-shield-generator-pack.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/SH-32_Shield_Generator_Pack
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12687,7 +12945,7 @@ The Directional Shield is a Backpack Stratagem that projects a wide energy shiel
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/sh-51-directional-shield.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/SH-51_Directional_Shield
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12736,7 +12994,7 @@ The SoS Beacon is a standard-issue Stratagem which causes the mission to be disp
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/sos-beacon.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/SoS_Beacon
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12785,7 +13043,7 @@ The SSSD Delivery Stratagem allows Helldivers to call down a Hellpod containing 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/sssd-delivery.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/SSSD_Delivery
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12946,7 +13204,7 @@ The StA-X3 W.A.S.P. Launcher, or simply W.A.S.P., is an anti-tank multiple micro
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/sta-x3-wasp-launcher.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/StA-X3_W.A.S.P._Launcher
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -12995,7 +13253,7 @@ The Super Earth Flag Stratagem is used to call down the Flag in the Spread Democ
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/super-earth-flag.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Super_Earth_Flag
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -13040,7 +13298,7 @@ The Tactical Video Camera Stratagem is an objective critical stratagem that is a
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/tactical-video-camera.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Tactical_Video_Camera
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -13138,7 +13396,7 @@ The TD-110 Maelstrom is a Stratagem that deploys a tracked ground vehicle armed 
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/td-110-maelstrom.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/TD-110_Maelstrom
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -13262,7 +13520,7 @@ The TD-220 Bastion MK XVI is a Stratagem that deploys a tracked ground vehicle a
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/td-220-bastion-mk-xvi.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/TD-220_Bastion_MK_XVI
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -13311,7 +13569,7 @@ The Tectonic Drill Stratagem allows Helldivers to call down a drill when at a su
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/tectonic-drill.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Tectonic_Drill
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -13441,7 +13699,7 @@ The Sterilizer is a Support Weapon Stratagem that sprays a caustic gas which slo
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/tx-41-sterilizer.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/TX-41_Sterilizer
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
@@ -13490,7 +13748,7 @@ The Upload Data Stratagem is used to start the data upload process. It's only av
 - 来源数据：[https://github.com/DionathaGoulart/Helldivers-api](https://github.com/DionathaGoulart/Helldivers-api)（基于 [The Helldivers Wiki](https://helldivers.wiki.gg/)）
 - API 记录：https://helldivers-api.dionatha.com.br/v1/stratagems/upload-data.json
 - Wiki 词条：https://helldivers.wiki.gg/wiki/Upload_Data
-- 数据版本：`2026-12-22.cce9772b`
+- 数据版本：`2026-12-28.8680ee37`
 - 许可：CC BY-NC-SA 4.0（以原项目和各 Wiki 页面实际许可为准）；非官方社区数据。
 
 ---
